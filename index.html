@@ -200,11 +200,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 // Cada plan enlaza a su producto en Paymenter (slug = el del producto en el panel).
 const SHOP = "https://clientes.nolagnetwork.net/products/servidores-dedicados/";
 const plans = [
-  {name:"Starter",  cpu:"Intel Quad Core i5/i7/Xeon 3.4 GHz+", price:85,  specs:["32 GB RAM","1 TB SSD","1 Gbps · 5 TB/mes","Proxy anti-DDoS incluido"]},
-  {name:"Standard", cpu:"Intel Xeon E3 / i7 3.5 GHz+",         price:135, specs:["64 GB DDR4","2 × 2 TB SSD","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
-  {name:"Pro",      cpu:"AMD Ryzen 5 5600X · 6c/12t",           price:189, specs:["128 GB DDR4","1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
-  {name:"Pro+",     cpu:"AMD Ryzen 7 5800X · 8c/16t",           price:215, specs:["64 GB DDR4","512 GB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"], hot:true},
-  {name:"Elite",    cpu:"AMD Ryzen 5 7600 · DDR5",              price:259, specs:["128 GB DDR5","2 × 1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+  {name:"Starter",  cpu:"Intel Quad Core i5/i7/Xeon 3.4 GHz+", price:89,  specs:["32 GB RAM","1 TB SSD","1 Gbps · 5 TB/mes","Proxy anti-DDoS incluido"]},
+  {name:"Standard", cpu:"Intel Xeon E3 / i7 3.5 GHz+",         price:155, specs:["64 GB DDR4","2 × 2 TB SSD","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+  {name:"Pro",      cpu:"AMD Ryzen 5 5600X · 6c/12t",           price:215, specs:["128 GB DDR4","1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+  {name:"Pro+",     cpu:"AMD Ryzen 7 5800X · 8c/16t",           price:235, specs:["64 GB DDR4","512 GB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"], hot:true},
+  {name:"Elite",    cpu:"AMD Ryzen 5 7600 · DDR5",              price:289, specs:["128 GB DDR5","2 × 1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
 ];
 document.getElementById("plans").innerHTML = plans.map(p => `
   <article class="plan${p.hot ? " hot" : ""}">
