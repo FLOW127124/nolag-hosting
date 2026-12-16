@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NoLag Hosting · Servidores dedicados para FiveM</title>
+<meta name="description" content="Servidores dedicados para FiveM en Nueva York con protección DDoS L4/L7, proxy anti-ataques y soporte 24/7. NoLag Network Hosting.">
+<link rel="icon" href="https://cdn.tebex.io/store/1344451/templates/313524/assets/d50575f0fe03f6496a7539bad354d0c226bdc6fa.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,900&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#08090b; --panel:#101115; --panel2:#15161b; --line:rgba(255,255,255,.08);
+  --text:#f5f6f8; --muted:#9a9ca5; --red:#ff263d; --red2:#e3132b; --blue:#168bff; --green:#22e07a;
+  --display:"Barlow Condensed","Arial Narrow",sans-serif; --sans:"Outfit",ui-sans-serif,system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:6px}
+
+/* ticker */
+.ticker{background:linear-gradient(90deg,#b80f22,var(--red),#b80f22);overflow:hidden;white-space:nowrap;font:italic 700 13px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.ticker div{display:inline-block;padding:7px 0;animation:tick 40s linear infinite}
+.ticker span{margin:0 18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;padding:14px 0;backdrop-filter:blur(14px);background:rgba(8,9,11,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;font:italic 900 22px var(--display);text-transform:uppercase}
+.brand img{width:34px;height:34px}
+.brand b{color:var(--red)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;transition:transform .15s,box-shadow .15s}
+.btn-red{background:linear-gradient(#ff3b50,var(--red2));color:#fff;box-shadow:0 8px 24px rgba(255,38,61,.3)}
+.btn-red:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(255,38,61,.45)}
+.btn-ghost{border:1px solid var(--line);background:rgba(255,255,255,.03)}
+.btn-ghost:hover{background:rgba(255,255,255,.08)}
+
+/* hero */
+.hero{position:relative;padding:90px 0 70px;background:
+  radial-gradient(700px 400px at 80% 20%,rgba(255,38,61,.18),transparent 70%),
+  radial-gradient(500px 300px at 10% 90%,rgba(22,139,255,.10),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+h1{font:italic 900 clamp(56px,8vw,104px)/.9 var(--display);text-transform:uppercase;margin:18px 0 22px}
+h1 em{color:var(--red);font-style:italic;text-shadow:0 0 40px rgba(255,38,61,.5)}
+.lead{color:var(--muted);font-size:18px;max-width:520px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.chips{display:flex;gap:8px;margin-top:26px;flex-wrap:wrap}
+.chips span{font:italic 700 13px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:5px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.hero-art{position:relative;display:grid;place-items:center}
+.hero-art img{width:min(380px,90%);filter:drop-shadow(0 20px 60px rgba(255,38,61,.35))}
+.float{position:absolute;padding:10px 14px;border-radius:12px;background:rgba(16,17,21,.85);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.float b{display:block;font:italic 900 22px var(--display)}
+.float small{color:var(--muted);font-size:12px}
+.f1{top:6%;right:4%} .f2{bottom:22%;left:0} .f2 b{color:var(--green)} .f3{bottom:2%;right:10%}
+
+/* sections */
+section{padding:80px 0}
+h2{font:italic 900 clamp(40px,5vw,60px)/1 var(--display);text-transform:uppercase;margin-bottom:12px}
+h2 em{color:var(--red);font-style:italic}
+.sub{color:var(--muted);max-width:620px;margin-bottom:40px}
+
+/* plans */
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.plan{position:relative;display:flex;flex-direction:column;padding:26px 22px;border-radius:18px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);transition:transform .2s,border-color .2s}
+.plan:hover{transform:translateY(-4px);border-color:rgba(255,38,61,.45)}
+.plan.hot{border-color:var(--red);box-shadow:0 0 0 1px var(--red),0 20px 50px rgba(255,38,61,.18)}
+.tag{position:absolute;top:-11px;left:22px;padding:3px 10px;border-radius:6px;background:var(--red);font:italic 700 12px var(--display);letter-spacing:.08em;text-transform:uppercase}
+.plan h3{font:italic 900 30px var(--display);text-transform:uppercase}
+.cpu{color:var(--blue);font-size:14px;font-weight:600;min-height:42px}
+.price{margin:16px 0 4px;font:italic 900 46px var(--display)}
+.price small{font:500 14px var(--sans);color:var(--muted)}
+.plan ul{list-style:none;margin:14px 0 22px;font-size:14px;color:var(--muted);flex:1}
+.plan li{padding:6px 0;border-bottom:1px dashed var(--line)}
+.plan li::before{content:"›";color:var(--red);font-weight:700;margin-right:8px}
+.plan .btn{justify-content:center}
+.note{margin-top:18px;font-size:13px;color:var(--muted)}
+
+/* features */
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.feat{padding:26px;border-radius:16px;background:var(--panel);border:1px solid var(--line)}
+.feat .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:rgba(255,38,61,.12);color:var(--red);font-size:22px;margin-bottom:14px}
+.feat h4{font:italic 900 24px var(--display);text-transform:uppercase;margin-bottom:6px}
+.feat p{color:var(--muted);font-size:15px}
+
+/* flow */
+.flow{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;padding:30px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
+.node{padding:16px 22px;border-radius:14px;border:1px solid var(--line);background:var(--panel2);text-align:center}
+.node b{display:block;font:italic 900 22px var(--display);text-transform:uppercase}
+.node small{color:var(--muted)}
+.node.red{border-color:var(--red)}
+.arrow{color:var(--red);font-size:26px}
+
+/* faq */
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--red);font-size:22px}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+
+/* final cta */
+.final{text-align:center;padding:60px 24px;border-radius:22px;background:radial-gradient(600px 260px at 50% 0,rgba(255,38,61,.25),transparent 70%),var(--panel);border:1px solid var(--line)}
+.final .cta{justify-content:center}
+
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-art{order:-1}.hero-art img{width:220px}.float{display:none}
+  .links{display:none}
+}
+@media (max-width:480px){nav .btn{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ticker" aria-hidden="true"><div>
+  <span>Protección DDoS L4/L7</span>•<span>Proxy anti-ataques incluido</span>•<span>Datacenter Nueva York</span>•<span>CDN de recursos FiveM</span>•<span>Soporte 24/7 en Discord</span>•<span>Entrega en minutos</span>•
+  <span>Protección DDoS L4/L7</span>•<span>Proxy anti-ataques incluido</span>•<span>Datacenter Nueva York</span>•<span>CDN de recursos FiveM</span>•<span>Soporte 24/7 en Discord</span>•<span>Entrega en minutos</span>•
+</div></div>
+
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="https://cdn.tebex.io/store/1344451/templates/313524/assets/d50575f0fe03f6496a7539bad354d0c226bdc6fa.png" alt="">NoLag <b>Hosting</b></a>
+  <div class="links"><a href="#planes">Planes</a><a href="#proteccion">Protección</a><a href="#faq">FAQ</a><a href="https://store.nolagnetwork.net/">Scripts</a></div>
+  <a class="btn btn-red" href="#planes">Ver planes</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div>
+    <span class="eyebrow"><i></i>NoLag Network · Hosting FiveM</span>
+    <h1>Servidores<br>dedicados<br><em>cero lag.</em></h1>
+    <p class="lead">Dedicados en Nueva York con proxy anti-DDoS, IP oculta y CDN de recursos ya configurados para FiveM. Tú pones el servidor, nosotros lo blindamos.</p>
+    <div class="cta"><a class="btn btn-red" href="#planes">Ver planes →</a><a class="btn btn-ghost" href="#proteccion">Cómo protegemos</a></div>
+    <div class="chips"><span>ESX</span><span>QBCore</span><span>QBox</span><span>Standalone</span></div>
+  </div>
+  <div class="hero-art">
+    <img src="https://cdn.tebex.io/store/1344451/templates/313524/assets/cd8cd1214bcfc77ca6ad98e01b1c123f81ddcfcb.png" alt="Logo NoLag Network">
+    <div class="float f1"><b>L4/L7</b><small>protección DDoS</small></div>
+    <div class="float f2"><b>~7 ms</b><small>proxy → servidor</small></div>
+    <div class="float f3"><b>24/7</b><small>soporte Discord</small></div>
+  </div>
+</div></header>
+
+<section id="planes"><div class="wrap">
+  <h2>Elige tu <em>máquina</em></h2>
+  <p class="sub">Hardware dedicado, sin compartir. Todos los planes incluyen proxy de protección, CDN de recursos y configuración del <code>server.cfg</code>.</p>
+  <div class="plans" id="plans"></div>
+  <p class="note">Precios en USD al mes. Starter incluye 5 TB de tráfico al mes (uso justo); el resto, tráfico ilimitado a 1 Gbps. Datacenter: Nueva York, EE. UU.</p>
+</div></section>
+
+<section id="proteccion"><div class="wrap">
+  <h2>Protección <em>de verdad</em></h2>
+  <p class="sub">Tus jugadores nunca ven la IP real de tu servidor. Los ataques golpean nuestro proxy, no tu máquina.</p>
+  <div class="flow">
+    <div class="node"><b>Jugadores</b><small>connect tu-servidor</small></div><span class="arrow">→</span>
+    <div class="node red"><b>Proxy NoLag</b><small>anti-DDoS + caché</small></div><span class="arrow">→</span>
+    <div class="node"><b>Tu dedicado</b><small>IP oculta · NY</small></div>
+  </div>
+  <div class="grid3" style="margin-top:16px">
+    <div class="feat"><div class="ic">🛡</div><h4>DDoS L4/L7</h4><p>Filtrado de ataques en la red y en la aplicación, sin coste extra.</p></div>
+    <div class="feat"><div class="ic">⚡</div><h4>CDN de recursos</h4><p>Los jugadores descargan tus coches y mapas desde la caché del proxy, no desde tu servidor.</p></div>
+    <div class="feat"><div class="ic">🔒</div><h4>IP oculta</h4><p>Listado indirecto en el server list de FiveM: nadie descubre tu origen.</p></div>
+    <div class="feat"><div class="ic">⚙</div><h4>Listo para FiveM</h4><p>Te entregamos el <code>server.cfg</code> del proxy configurado y probado.</p></div>
+    <div class="feat"><div class="ic">🖥</div><h4>Root total</h4><p>Acceso root/administrador, KVM y reinicio desde panel.</p></div>
+    <div class="feat"><div class="ic">💬</div><h4>Soporte 24/7</h4><p>Ayuda real en Discord de gente que monta servidores FiveM a diario.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2>Preguntas <em>frecuentes</em></h2>
+  <details><summary>¿Cuánto tarda la entrega?</summary><p>Normalmente menos de 1 hora tras confirmar el pago, con el proxy ya configurado.</p></details>
+  <details><summary>¿Qué sistema operativo puedo usar?</summary><p>Ubuntu 22.04/24.04, Debian 13, AlmaLinux o Windows Server (con licencia de pago).</p></details>
+  <details><summary>¿Cuántos jugadores aguanta cada plan?</summary><p>Depende de tus scripts. Como guía: Starter hasta ~64, Standard ~100, Pro y Pro+ 150–200, Elite más de 200 con un framework optimizado.</p></details>
+  <details><summary>¿Puedo cambiar de plan?</summary><p>Sí. Te migramos a una máquina mayor y el proxy sigue igual, sin cambiar la IP de conexión de tus jugadores.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>Abre un ticket en nuestro Discord y te pasamos los métodos de pago disponibles.</p></details>
+</div></section>
+
+<section><div class="wrap"><div class="final">
+  <h2>¿Listo para <em>cero lag</em>?</h2>
+  <p class="sub" style="margin:0 auto 10px">Abre un ticket y tu servidor estará online hoy.</p>
+  <div class="cta"><a class="btn btn-red discord" href="#">Abrir ticket en Discord</a><a class="btn btn-ghost" href="#planes">Ver planes</a></div>
+</div></div></section>
+
+<footer><div class="wrap">
+  <span>© 2026 NoLag Network · Hosting</span>
+  <span><a href="https://store.nolagnetwork.net/">Tienda de scripts</a></span>
+</div></footer>
+
+<script>
+// shortcut: los botones abren el Discord hasta tener panel de facturación (WHMCS); entonces cambia ORDER_URL por el enlace de cada producto.
+const DISCORD = "https://discord.gg/CAMBIAR";
+const plans = [
+  {name:"Starter",  cpu:"Intel Quad Core i5/i7/Xeon 3.4 GHz+", price:85,  specs:["32 GB RAM","1 TB SSD","1 Gbps · 5 TB/mes","Proxy anti-DDoS incluido"]},
+  {name:"Standard", cpu:"Intel Xeon E3 / i7 3.5 GHz+",         price:135, specs:["64 GB DDR4","2 × 2 TB SSD","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+  {name:"Pro",      cpu:"AMD Ryzen 5 5600X · 6c/12t",           price:189, specs:["128 GB DDR4","1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+  {name:"Pro+",     cpu:"AMD Ryzen 7 5800X · 8c/16t",           price:215, specs:["64 GB DDR4","512 GB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"], hot:true},
+  {name:"Elite",    cpu:"AMD Ryzen 5 7600 · DDR5",              price:259, specs:["128 GB DDR5","2 × 1 TB NVMe","1 Gbps ilimitado","Proxy anti-DDoS incluido"]},
+];
+document.getElementById("plans").innerHTML = plans.map(p => `
+  <article class="plan${p.hot ? " hot" : ""}">
+    ${p.hot ? '<span class="tag">Más elegido</span>' : ""}
+    <h3>${p.name}</h3>
+    <div class="cpu">${p.cpu}</div>
+    <div class="price">$${p.price}<small> /mes</small></div>
+    <ul>${p.specs.map(s => `<li>${s}</li>`).join("")}</ul>
+    <a class="btn ${p.hot ? "btn-red" : "btn-ghost"} discord" href="#">Contratar</a>
+  </article>`).join("");
+document.querySelectorAll(".discord").forEach(a => { a.href = DISCORD; a.target = "_blank"; a.rel = "noopener"; });
+</script>
+</body>
+</html>
